@@ -1,0 +1,3 @@
+{ "name": "hn-agent", "version": "1.0.0", "main": "agent.ts",
+  "scripts": { "build": "frida-compile agent.ts -o _agent.js -c" },
+  "devDependencies": { "frida-compile": "^16.4.1", "frida-il2cpp-bridge": "^0.9.1", "@types/frida-gum": "^18.7.0" } }
